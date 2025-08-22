@@ -1,0 +1,726 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "id": "1377654"
+    },
+    "errors": [],
+    "results": 1,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 1377654,
+                "referee": "Sandro Schärer, Switzerland",
+                "timezone": "UTC",
+                "date": "2025-06-08T19:00:00+00:00",
+                "timestamp": 1749409200,
+                "periods": {
+                    "first": 1749409200,
+                    "second": 1749412800
+                },
+                "venue": {
+                    "id": 700,
+                    "name": "Allianz Arena",
+                    "city": "München"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 5,
+                "name": "UEFA Nations League",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/5.png",
+                "flag": null,
+                "season": 2024,
+                "round": "Final",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 27,
+                    "name": "Portugal",
+                    "logo": "https://media.api-sports.io/football/teams/27.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 9,
+                    "name": "Spain",
+                    "logo": "https://media.api-sports.io/football/teams/9.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": 5,
+                    "away": 3
+                }
+            },
+            "events": [
+                {
+                    "time": {
+                        "elapsed": 19,
+                        "extra": null
+                    },
+                    "team": {
+                        "id": 27,
+                        "name": "Portugal",
+                        "logo": "https://media.api-sports.io/football/teams/27.png"
+                    },
+                    "player": {
+                        "id": 265595,
+                        "name": "Gonçalo Inácio"
+                    },
+                    "assist": {
+                        "id": null,
+                        "name": null
+                    },
+                    "type": "Card",
+                    "detail": "Yellow Card",
+                    "comments": "Foul"
+                },
+                {
+                    "time": {
+                        "elapsed": 61,
+                        "extra": null
+                    },
+                    "team": {
+                        "id": 27,
+                        "name": "Portugal",
+                        "logo": "https://media.api-sports.io/football/teams/27.png"
+                    },
+                    "player": {
+                        "id": 874,
+                        "name": "Cristiano Ronaldo"
+                    },
+                    "assist": {
+                        "id": null,
+                        "name": null
+                    },
+                    "type": "Goal",
+                    "detail": "Normal Goal",
+                    "comments": null
+                },
+                {
+                    "time": {
+                        "elapsed": 111,
+                        "extra": null
+                    },
+                    "team": {
+                        "id": 9,
+                        "name": "Spain",
+                        "logo": "https://media.api-sports.io/football/teams/9.png"
+                    },
+                    "player": {
+                        "id": 47323,
+                        "name": "Mikel Oyarzabal"
+                    },
+                    "assist": {
+                        "id": 59,
+                        "name": "Álvaro Morata"
+                    },
+                    "type": "subst",
+                    "detail": "Substitution 6",
+                    "comments": null
+                }
+            ],
+            "lineups": [
+                {
+                    "team": {
+                        "id": 27,
+                        "name": "Portugal",
+                        "logo": "https://media.api-sports.io/football/teams/27.png",
+                        "colors": {
+                            "player": {
+                                "primary": "a81d30",
+                                "number": "e2bf22",
+                                "border": "a81d30"
+                            },
+                            "goalkeeper": {
+                                "primary": "0c0c0b",
+                                "number": "f0f0f0",
+                                "border": "0c0c0b"
+                            }
+                        }
+                    },
+                    "formation": null,
+                    "startXI": [
+                        {
+                            "player": {
+                                "id": 369,
+                                "name": "Diogo Costa",
+                                "number": 1,
+                                "pos": "G",
+                                "grid": null
+                            }
+                        },
+                        {
+                            "player": {
+                                "id": 1864,
+                                "name": "Pedro Neto",
+                                "number": 20,
+                                "pos": "F",
+                                "grid": null
+                            }
+                        }
+                    ],
+                    "substitutes": [
+                        {
+                            "player": {
+                                "id": 130,
+                                "name": "Nélson Semedo",
+                                "number": 2,
+                                "pos": "D",
+                                "grid": null
+                            }
+                        },
+                        {
+                            "player": {
+                                "id": 18748,
+                                "name": "Pedro Gonçalves",
+                                "number": 19,
+                                "pos": "M",
+                                "grid": null
+                            }
+                        }
+                    ],
+                    "coach": {
+                        "id": 48,
+                        "name": "Roberto Martínez Montoliú",
+                        "photo": "https://media.api-sports.io/football/coachs/48.png"
+                    }
+                },
+                {
+                    "team": {
+                        "id": 9,
+                        "name": "Spain",
+                        "logo": "https://media.api-sports.io/football/teams/9.png",
+                        "colors": {
+                            "player": {
+                                "primary": "dfe1ba",
+                                "number": "db0626",
+                                "border": "dfe1ba"
+                            },
+                            "goalkeeper": {
+                                "primary": "000302",
+                                "number": "cdf111",
+                                "border": "000302"
+                            }
+                        }
+                    },
+                    "formation": null,
+                    "startXI": [
+                        {
+                            "player": {
+                                "id": 47270,
+                                "name": "Unai Simón",
+                                "number": 23,
+                                "pos": "G",
+                                "grid": null
+                            }
+                        },
+                        {
+                            "player": {
+                                "id": 183799,
+                                "name": "Nico Williams",
+                                "number": 11,
+                                "pos": "F",
+                                "grid": null
+                            }
+                        }
+                    ],
+                    "substitutes": [
+                        {
+                            "player": {
+                                "id": 47311,
+                                "name": "Mikel Merino",
+                                "number": 6,
+                                "pos": "M",
+                                "grid": null
+                            }
+                        },
+                        {
+                            "player": {
+                                "id": 358628,
+                                "name": "Samuel Aghehowa",
+                                "number": 26,
+                                "pos": "F",
+                                "grid": null
+                            }
+                        }
+                    ],
+                    "coach": {
+                        "id": 5832,
+                        "name": "Luis de la Fuente Castillo",
+                        "photo": "https://media.api-sports.io/football/coachs/5832.png"
+                    }
+                }
+            ],
+            "statistics": [
+                {
+                    "team": {
+                        "id": 27,
+                        "name": "Portugal",
+                        "logo": "https://media.api-sports.io/football/teams/27.png"
+                    },
+                    "statistics": [
+                        {
+                            "type": "Shots on Goal",
+                            "value": 2
+                        },
+                        {
+                            "type": "Shots off Goal",
+                            "value": 4
+                        },
+                        {
+                            "type": "Total Shots",
+                            "value": 7
+                        },
+                        {
+                            "type": "Blocked Shots",
+                            "value": 1
+                        },
+                        {
+                            "type": "Shots insidebox",
+                            "value": 5
+                        },
+                        {
+                            "type": "Shots outsidebox",
+                            "value": 2
+                        },
+                        {
+                            "type": "Fouls",
+                            "value": 14
+                        },
+                        {
+                            "type": "Corner Kicks",
+                            "value": 3
+                        },
+                        {
+                            "type": "Offsides",
+                            "value": 4
+                        },
+                        {
+                            "type": "Ball Possession",
+                            "value": "39%"
+                        },
+                        {
+                            "type": "Yellow Cards",
+                            "value": 3
+                        },
+                        {
+                            "type": "Red Cards",
+                            "value": null
+                        },
+                        {
+                            "type": "Goalkeeper Saves",
+                            "value": 4
+                        },
+                        {
+                            "type": "Total passes",
+                            "value": 510
+                        },
+                        {
+                            "type": "Passes accurate",
+                            "value": 441
+                        },
+                        {
+                            "type": "Passes %",
+                            "value": "86%"
+                        },
+                        {
+                            "type": "expected_goals",
+                            "value": null
+                        },
+                        {
+                            "type": "goals_prevented",
+                            "value": null
+                        }
+                    ]
+                },
+                {
+                    "team": {
+                        "id": 9,
+                        "name": "Spain",
+                        "logo": "https://media.api-sports.io/football/teams/9.png"
+                    },
+                    "statistics": [
+                        {
+                            "type": "Shots on Goal",
+                            "value": 6
+                        },
+                        {
+                            "type": "Shots off Goal",
+                            "value": 8
+                        },
+                        {
+                            "type": "Total Shots",
+                            "value": 16
+                        },
+                        {
+                            "type": "Blocked Shots",
+                            "value": 2
+                        },
+                        {
+                            "type": "Shots insidebox",
+                            "value": 8
+                        },
+                        {
+                            "type": "Shots outsidebox",
+                            "value": 8
+                        },
+                        {
+                            "type": "Fouls",
+                            "value": 19
+                        },
+                        {
+                            "type": "Corner Kicks",
+                            "value": 4
+                        },
+                        {
+                            "type": "Offsides",
+                            "value": 3
+                        },
+                        {
+                            "type": "Ball Possession",
+                            "value": "61%"
+                        },
+                        {
+                            "type": "Yellow Cards",
+                            "value": 4
+                        },
+                        {
+                            "type": "Red Cards",
+                            "value": null
+                        },
+                        {
+                            "type": "Goalkeeper Saves",
+                            "value": 0
+                        },
+                        {
+                            "type": "Total passes",
+                            "value": 812
+                        },
+                        {
+                            "type": "Passes accurate",
+                            "value": 755
+                        },
+                        {
+                            "type": "Passes %",
+                            "value": "93%"
+                        },
+                        {
+                            "type": "expected_goals",
+                            "value": null
+                        },
+                        {
+                            "type": "goals_prevented",
+                            "value": null
+                        }
+                    ]
+                }
+            ],
+            "players": [
+                {
+                    "team": {
+                        "id": 27,
+                        "name": "Portugal",
+                        "logo": "https://media.api-sports.io/football/teams/27.png",
+                        "update": "2025-06-12T13:58:17+00:00"
+                    },
+                    "players": [
+                        {
+                            "player": {
+                                "id": 369,
+                                "name": "Diogo Costa",
+                                "photo": "https://media.api-sports.io/football/players/369.png"
+                            },
+                            "statistics": [
+                                {
+                                    "games": {
+                                        "minutes": 120,
+                                        "number": 1,
+                                        "position": "G",
+                                        "rating": "7.2",
+                                        "captain": false,
+                                        "substitute": false
+                                    },
+                                    "offsides": null,
+                                    "shots": {
+                                        "total": null,
+                                        "on": null
+                                    },
+                                    "goals": {
+                                        "total": null,
+                                        "conceded": 2,
+                                        "assists": 0,
+                                        "saves": 4
+                                    },
+                                    "passes": {
+                                        "total": 35,
+                                        "key": null,
+                                        "accuracy": "28"
+                                    },
+                                    "tackles": {
+                                        "total": null,
+                                        "blocks": null,
+                                        "interceptions": null
+                                    },
+                                    "duels": {
+                                        "total": null,
+                                        "won": null
+                                    },
+                                    "dribbles": {
+                                        "attempts": null,
+                                        "success": null,
+                                        "past": null
+                                    },
+                                    "fouls": {
+                                        "drawn": null,
+                                        "committed": null
+                                    },
+                                    "cards": {
+                                        "yellow": 0,
+                                        "red": 0
+                                    },
+                                    "penalty": {
+                                        "won": null,
+                                        "commited": null,
+                                        "scored": 0,
+                                        "missed": 0,
+                                        "saved": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "player": {
+                                "id": 18748,
+                                "name": "Pedro Gonçalves",
+                                "photo": "https://media.api-sports.io/football/players/18748.png"
+                            },
+                            "statistics": [
+                                {
+                                    "games": {
+                                        "minutes": null,
+                                        "number": 19,
+                                        "position": "M",
+                                        "rating": null,
+                                        "captain": false,
+                                        "substitute": true
+                                    },
+                                    "offsides": null,
+                                    "shots": {
+                                        "total": null,
+                                        "on": null
+                                    },
+                                    "goals": {
+                                        "total": null,
+                                        "conceded": 0,
+                                        "assists": null,
+                                        "saves": null
+                                    },
+                                    "passes": {
+                                        "total": null,
+                                        "key": null,
+                                        "accuracy": null
+                                    },
+                                    "tackles": {
+                                        "total": null,
+                                        "blocks": null,
+                                        "interceptions": null
+                                    },
+                                    "duels": {
+                                        "total": null,
+                                        "won": null
+                                    },
+                                    "dribbles": {
+                                        "attempts": null,
+                                        "success": null,
+                                        "past": null
+                                    },
+                                    "fouls": {
+                                        "drawn": null,
+                                        "committed": null
+                                    },
+                                    "cards": {
+                                        "yellow": 0,
+                                        "red": 0
+                                    },
+                                    "penalty": {
+                                        "won": null,
+                                        "commited": null,
+                                        "scored": 0,
+                                        "missed": 0,
+                                        "saved": null
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "team": {
+                        "id": 9,
+                        "name": "Spain",
+                        "logo": "https://media.api-sports.io/football/teams/9.png",
+                        "update": "2025-06-12T13:58:18+00:00"
+                    },
+                    "players": [
+                        {
+                            "player": {
+                                "id": 47270,
+                                "name": "Unai Simón",
+                                "photo": "https://media.api-sports.io/football/players/47270.png"
+                            },
+                            "statistics": [
+                                {
+                                    "games": {
+                                        "minutes": 120,
+                                        "number": 23,
+                                        "position": "G",
+                                        "rating": "6.2",
+                                        "captain": true,
+                                        "substitute": false
+                                    },
+                                    "offsides": null,
+                                    "shots": {
+                                        "total": null,
+                                        "on": null
+                                    },
+                                    "goals": {
+                                        "total": null,
+                                        "conceded": 2,
+                                        "assists": 0,
+                                        "saves": null
+                                    },
+                                    "passes": {
+                                        "total": 28,
+                                        "key": null,
+                                        "accuracy": "25"
+                                    },
+                                    "tackles": {
+                                        "total": null,
+                                        "blocks": null,
+                                        "interceptions": null
+                                    },
+                                    "duels": {
+                                        "total": null,
+                                        "won": null
+                                    },
+                                    "dribbles": {
+                                        "attempts": null,
+                                        "success": null,
+                                        "past": null
+                                    },
+                                    "fouls": {
+                                        "drawn": null,
+                                        "committed": null
+                                    },
+                                    "cards": {
+                                        "yellow": 0,
+                                        "red": 0
+                                    },
+                                    "penalty": {
+                                        "won": null,
+                                        "commited": null,
+                                        "scored": 0,
+                                        "missed": 0,
+                                        "saved": 0
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "player": {
+                                "id": 358628,
+                                "name": "Samuel Aghehowa",
+                                "photo": "https://media.api-sports.io/football/players/358628.png"
+                            },
+                            "statistics": [
+                                {
+                                    "games": {
+                                        "minutes": null,
+                                        "number": 26,
+                                        "position": "F",
+                                        "rating": null,
+                                        "captain": false,
+                                        "substitute": true
+                                    },
+                                    "offsides": null,
+                                    "shots": {
+                                        "total": null,
+                                        "on": null
+                                    },
+                                    "goals": {
+                                        "total": null,
+                                        "conceded": 0,
+                                        "assists": null,
+                                        "saves": null
+                                    },
+                                    "passes": {
+                                        "total": null,
+                                        "key": null,
+                                        "accuracy": null
+                                    },
+                                    "tackles": {
+                                        "total": null,
+                                        "blocks": null,
+                                        "interceptions": null
+                                    },
+                                    "duels": {
+                                        "total": null,
+                                        "won": null
+                                    },
+                                    "dribbles": {
+                                        "attempts": null,
+                                        "success": null,
+                                        "past": null
+                                    },
+                                    "fouls": {
+                                        "drawn": null,
+                                        "committed": null
+                                    },
+                                    "cards": {
+                                        "yellow": 0,
+                                        "red": 0
+                                    },
+                                    "penalty": {
+                                        "won": null,
+                                        "commited": null,
+                                        "scored": 0,
+                                        "missed": 0,
+                                        "saved": null
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,504 @@
+{
+  "get": "fixtures",
+  "parameters": {
+    "date": "2025-06-03"
+  },
+  "errors": [],
+  "results": 139,
+  "paging": {
+    "current": 1,
+    "total": 1
+  },
+  "response": [
+    {
+      "fixture": {
+        "id": 1338416,
+        "referee": "Gorky Stalin Araujo Zambrano, Ecuador",
+        "timezone": "UTC",
+        "date": "2025-06-03T00:00:00+00:00",
+        "timestamp": 1748908800,
+        "periods": {
+          "first": 1748908800,
+          "second": 1748912400
+        },
+        "venue": {
+          "id": 465,
+          "name": "Estadio Olímpico Atahualpa",
+          "city": "Quito"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 5
+        }
+      },
+      "league": {
+        "id": 242,
+        "name": "Liga Pro",
+        "country": "Ecuador",
+        "logo": "https://media.api-sports.io/football/leagues/242.png",
+        "flag": "https://media.api-sports.io/flags/ec.svg",
+        "season": 2025,
+        "round": "Regular Season - 15",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 21103,
+          "name": "Cuniburo",
+          "logo": "https://media.api-sports.io/football/teams/21103.png",
+          "winner": true
+        },
+        "away": {
+          "id": 18762,
+          "name": "Libertad",
+          "logo": "https://media.api-sports.io/football/teams/18762.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 0
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1353353,
+        "referee": "Andre Luiz Skettino Policarpo Bento, Brazil",
+        "timezone": "UTC",
+        "date": "2025-06-03T00:00:00+00:00",
+        "timestamp": 1748908800,
+        "periods": {
+          "first": 1748908800,
+          "second": 1748912400
+        },
+        "venue": {
+          "id": 260,
+          "name": "Estádio Leônidas Sodré de Castro",
+          "city": "Belém, Pará"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 6
+        }
+      },
+      "league": {
+        "id": 72,
+        "name": "Serie B",
+        "country": "Brazil",
+        "logo": "https://media.api-sports.io/football/leagues/72.png",
+        "flag": "https://media.api-sports.io/flags/br.svg",
+        "season": 2025,
+        "round": "Regular Season - 10",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 149,
+          "name": "Paysandu",
+          "logo": "https://media.api-sports.io/football/teams/149.png",
+          "winner": false
+        },
+        "away": {
+          "id": 140,
+          "name": "Criciuma",
+          "logo": "https://media.api-sports.io/football/teams/140.png",
+          "winner": true
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 1
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1375280,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2025-06-03T00:00:00+00:00",
+        "timestamp": 1748908800,
+        "periods": {
+          "first": 1748908800,
+          "second": 1748912400
+        },
+        "venue": {
+          "id": 1207,
+          "name": "Estadio Rommel Fernández Gutiérrez",
+          "city": "Ciudad de Panamá"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 4
+        }
+      },
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/666.png",
+        "flag": null,
+        "season": 2025,
+        "round": "Friendlies 2",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 1781,
+          "name": "Panama W",
+          "logo": "https://media.api-sports.io/football/teams/1781.png",
+          "winner": true
+        },
+        "away": {
+          "id": 16924,
+          "name": "Bolivia W",
+          "logo": "https://media.api-sports.io/football/teams/16924.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 5,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 5,
+          "away": 1
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1369832,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2025-06-03T01:00:00+00:00",
+        "timestamp": 1748912400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "American Fork High School Stadium",
+          "city": "American Fork, Utah"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 1116,
+        "name": "WPSL",
+        "country": "USA",
+        "logo": "https://media.api-sports.io/football/leagues/1116.png",
+        "flag": "https://media.api-sports.io/flags/us.svg",
+        "season": 2025,
+        "round": "Central - 5",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 23867,
+          "name": "Utah Surf",
+          "logo": "https://media.api-sports.io/football/teams/23867.png",
+          "winner": null
+        },
+        "away": {
+          "id": 23787,
+          "name": "Griffins",
+          "logo": "https://media.api-sports.io/football/teams/23787.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1376902,
+        "referee": "J. Ortiz",
+        "timezone": "UTC",
+        "date": "2025-06-03T01:15:00+00:00",
+        "timestamp": 1748913300,
+        "periods": {
+          "first": 1748913300,
+          "second": 1748916900
+        },
+        "venue": {
+          "id": 378,
+          "name": "Estadio Hernán Ramírez Villegas",
+          "city": "Pereira"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 241,
+        "name": "Copa Colombia",
+        "country": "Colombia",
+        "logo": "https://media.api-sports.io/football/leagues/241.png",
+        "flag": "https://media.api-sports.io/flags/co.svg",
+        "season": 2025,
+        "round": "Group Stage - 2",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 1462,
+          "name": "Deportivo Pereira",
+          "logo": "https://media.api-sports.io/football/teams/1462.png",
+          "winner": null
+        },
+        "away": {
+          "id": 1147,
+          "name": "Fortaleza FC",
+          "logo": "https://media.api-sports.io/football/teams/1147.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 0,
+          "away": 0
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },    
+    {
+      "fixture": {
+        "id": 1363325,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2025-06-03T23:30:00+00:00",
+        "timestamp": 1748993400,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": null,
+          "name": "Marathon Soccer Park",
+          "city": "Austell"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 1117,
+        "name": "USL W League",
+        "country": "USA",
+        "logo": "https://media.api-sports.io/football/leagues/1117.png",
+        "flag": "https://media.api-sports.io/flags/us.svg",
+        "season": 2025,
+        "round": "Southern Conference - 5",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 23922,
+          "name": "SSA Royals",
+          "logo": "https://media.api-sports.io/football/teams/23922.png",
+          "winner": null
+        },
+        "away": {
+          "id": 23931,
+          "name": "Asheville City W",
+          "logo": "https://media.api-sports.io/football/teams/23931.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1372906,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2025-06-03T23:30:00+00:00",
+        "timestamp": 1748993400,
+        "periods": {
+          "first": 1748993400,
+          "second": 1748997000
+        },
+        "venue": {
+          "id": 310,
+          "name": "Stade Saputo",
+          "city": "Montreal, Quebec"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": 7
+        }
+      },
+      "league": {
+        "id": 666,
+        "name": "Friendlies Women",
+        "country": "World",
+        "logo": "https://media.api-sports.io/football/leagues/666.png",
+        "flag": null,
+        "season": 2025,
+        "round": "Friendlies 1",
+        "standings": false
+      },
+      "teams": {
+        "home": {
+          "id": 1717,
+          "name": "Canada W",
+          "logo": "https://media.api-sports.io/football/teams/1717.png",
+          "winner": true
+        },
+        "away": {
+          "id": 14459,
+          "name": "Haiti W",
+          "logo": "https://media.api-sports.io/football/teams/14459.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 3,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 3,
+          "away": 1
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    }
+  ]
+}
